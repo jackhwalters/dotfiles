@@ -41,6 +41,13 @@
       "auto_open": false,
     },
   },
+  // The Claude agent answers on the sign-in of the `claude` command, with no
+  // API key. The review flow's ask thread uses it when Zed has no model.
+  "agent_servers": {
+    "claude-acp": {
+      "type": "registry",
+    },
+  },
   "outline_panel": {
     "dock": "left",
   },
