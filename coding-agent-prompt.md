@@ -13,3 +13,4 @@
 - Do not add the city/ workspace name prepended to the branch name, e.g. moscow/*.
 - Never respond to comments from anyone apart from the reviewbot without my explicit say so.
 - When I post a change request and the CI is green, unmark it from draft automatically.
+- When you refer back to a label you made earlier (e.g. "Option 3", "Layer 2", "Approach B"), say again what it is in a few words. Do not use the label alone, because I will not remember what it means some messages later.
