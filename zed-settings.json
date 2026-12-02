@@ -27,6 +27,12 @@
       "enable_thinking": true,
       "effort": "high"
     },
+    // The changewalk review flow asks this model for the reading order
+    // and the notes. Zed's commit messages come from it too.
+    "commit_message_model": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5"
+    },
     "button": false,
     "favorite_models": [
       {
